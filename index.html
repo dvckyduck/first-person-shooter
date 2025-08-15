@@ -1,0 +1,44 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D First Person Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="blocker">
+        <div id="instructions">
+            <p style="font-size:36px">Click to play</p>
+            <p>
+                Move: WASD<br/>
+                Run: SHIFT<br/>
+                Slide: L-CTRL<br/>
+                Jump: SPACE<br/>
+                Look: MOUSE<br/>
+                Shoot: LEFT CLICK<br/>
+                Aim: RIGHT CLICK<br/>
+                Reload: R
+            </p>
+        </div>
+    </div>
+    <div id="badge-overlay">
+        <div id="badge-menu">
+            <h2>Badges</h2>
+            <div id="badge-container"></div>
+            <p>Press 'Q' to close</p>
+        </div>
+    </div>
+    <canvas id="game-canvas"></canvas>
+    <div id="crosshair">+</div>
+    <div id="ammo-display"></div>
+    <script type="importmap">
+    {
+        "imports": {
+            "three": "https://unpkg.com/three@0.158.0/build/three.module.js",
+            "three/addons/": "https://unpkg.com/three@0.158.0/examples/jsm/"
+        }
+    }
+    </script>
+    <script type="module" src="main.js"></script>
+</body>
+</html>

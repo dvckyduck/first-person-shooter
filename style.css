@@ -1,0 +1,148 @@
+body {
+    margin: 0;
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+}
+
+#game-canvas {
+    display: block;
+}
+
+#blocker {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#instructions {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-size: 14px;
+    cursor: pointer;
+    color: white;
+}
+
+#crosshair {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-size: 24px;
+    font-family: monospace;
+    pointer-events: none;
+    display: none; /* Hidden by default */
+    text-shadow: 1px 1px 2px black;
+}
+
+#ammo-display {
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    color: white;
+    font-size: 24px;
+    font-family: monospace;
+    pointer-events: none;
+    display: none; /* Hidden by default */
+    text-shadow: 1px 1px 2px black;
+}
+
+#badge-overlay {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.75);
+    display: none; /* Hidden by default */
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-family: monospace;
+    z-index: 10;
+}
+
+#badge-menu {
+    width: 80%;
+    max-width: 800px;
+    height: 70%;
+    background-color: rgba(20, 20, 20, 0.9);
+    border: 2px solid #ccc;
+    border-radius: 10px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+#badge-menu h2 {
+    margin-top: 0;
+    border-bottom: 1px solid #555;
+    padding-bottom: 10px;
+}
+
+#badge-container {
+    flex-grow: 1;
+    overflow-y: auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+    padding: 10px;
+}
+
+.badge {
+    background-color: #333;
+    border: 1px solid #555;
+    border-radius: 8px;
+    width: 180px;
+    padding: 15px;
+    text-align: center;
+    transition: transform 0.2s, background-color 0.2s;
+}
+
+.badge.unlocked {
+    background-color: #4a412a;
+    border-color: #ffd700;
+}
+
+.badge-icon {
+    width: 80px;
+    height: 80px;
+    margin: 0 auto 10px auto;
+    background-color: #222;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 40px;
+    color: #666;
+}
+
+.badge.unlocked .badge-icon {
+    background-color: #ffd700;
+    color: #333;
+}
+
+.badge h3 {
+    margin: 0 0 5px 0;
+    font-size: 16px;
+    color: #eee;
+}
+
+.badge.unlocked h3 {
+    color: #ffd700;
+}
+
+.badge p {
+    margin: 0;
+    font-size: 12px;
+    color: #aaa;
+}
